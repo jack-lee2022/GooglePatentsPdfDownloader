@@ -1,0 +1,7 @@
+.spyproject
+__pycache__
+chromedriver.exe
+pdf/
+*.egg-info/
+build/
+dist/
